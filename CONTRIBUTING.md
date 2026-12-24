@@ -13,11 +13,15 @@ never contribute, attach, paste, or link to:
 - game executables or libraries (`.exe`, `.dll`, and similar);
 - fastfiles (`.ff`) or any other game asset;
 - GSC scripts extracted from the game;
+- leaked files, debug symbols (`.pdb`, `.map`) or internal builds;
+- decompiled or disassembled code, or code translated from it;
+- decryption keys of game files;
 - network captures of game traffic (`.pcap`, `.pcapng`, hex dumps of captured packets).
 
 This applies to pull requests, issues, discussions, and comments. Such content will be
 removed, and repeated violations lead to a ban. Describe what you observed in your own
-words instead, and write original code and tests.
+words instead, and write original code and tests. Say where each fact about a format or
+a behaviour comes from: a measurement, an observation or a public document.
 
 ## Workflow
 

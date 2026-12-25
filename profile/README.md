@@ -26,13 +26,21 @@ pleasant to contribute to.
 ## Status
 
 The project is at a **very early stage**. There is nothing to download or run yet.
-The first milestones are about laying the foundations: protocol research, the
-architecture of the server, and the contribution workflow.
+The first milestones are about laying the foundations: the architecture of the
+server and the contribution workflow.
 
 ## Repository
 
-The code will live in a single monorepo:
-[`palaestra-org/palaestra`](https://github.com/palaestra-org/palaestra) (not published yet).
+Everything lives in a single monorepo:
+[`palaestra-org/palaestra`](https://github.com/palaestra-org/palaestra).
+
+## Disclaimer
+
+Palaestra is an independent community project. It is **not affiliated with,
+endorsed by, or sponsored by Activision Publishing, Inc.** or the Plutonium
+project. All trademarks and game names belong to their respective owners and are
+used here only to describe compatibility. Palaestra contains and distributes no
+game files: hosts use their own copy of the game.
 It will eventually hold the Rust server, an API, a web application, contracts and
 the project documentation.
 

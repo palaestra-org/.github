@@ -33,21 +33,13 @@ server and the contribution workflow.
 
 Everything lives in a single monorepo:
 [`palaestra-org/palaestra`](https://github.com/palaestra-org/palaestra).
-
-## Disclaimer
-
-Palaestra is an independent community project. It is **not affiliated with,
-endorsed by, or sponsored by Activision Publishing, Inc.** or the Plutonium
-project. All trademarks and game names belong to their respective owners and are
-used here only to describe compatibility. Palaestra contains and distributes no
-game files: hosts use their own copy of the game.
 It will eventually hold the Rust server, an API, a web application, contracts and
 the project documentation.
 
 ## Contributing
 
-Contributions will be welcome once the repository is public. The contribution
-rules are described in [CONTRIBUTING.md](https://github.com/palaestra-org/.github/blob/main/CONTRIBUTING.md). In short: fork, open a
+The contribution rules are described in
+[CONTRIBUTING.md](https://github.com/palaestra-org/.github/blob/main/CONTRIBUTING.md). In short: fork, open a
 pull request, follow Conventional Commits, pass the CI, and get a maintainer's
 approval. **Never contribute game files**, the project contains no third-party game
 content.
@@ -57,8 +49,8 @@ To report a security issue, see [SECURITY.md](https://github.com/palaestra-org/.
 ## Disclaimer
 
 Palaestra is an independent community project. It is **not affiliated with,
-endorsed by, or sponsored by Activision Publishing, Inc.** or any of its
-subsidiaries or licensors. All trademarks and game names mentioned belong to their
-respective owners and are used here only to describe compatibility. Palaestra
-does not contain, distribute, or require any copyrighted game assets other than
-what players already own through their own copy of the game.
+endorsed by, or sponsored by Activision Publishing, Inc.**, any of its
+subsidiaries or licensors, or the Plutonium project. All trademarks and game names
+mentioned belong to their respective owners and are used here only to describe
+compatibility. Palaestra contains and distributes no game files. Hosts must supply
+them from their own lawfully acquired copy of the game.
